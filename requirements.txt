@@ -1,3 +1,6 @@
+streamlit #frontend lib
+
+
 #Utility lib
 numpy
 pandas
@@ -15,9 +18,10 @@ bcrypt
 segno #to create QR codes
 pillow 
 
-streamlit #frontend lib
 
 
+librosa #for audio processing with embeddings
+resemblyzer
 
 
 
